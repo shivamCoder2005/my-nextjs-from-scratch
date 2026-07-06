@@ -1,0 +1,25 @@
+{
+  "name": "my-nextjs-from-scratch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build:server": "babel src --out-dir dist",
+    "build:client": "esbuild client.js --bundle --minify --outfile=public/bundle.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@babel/cli": "^8.0.1",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-react": "^8.0.1",
+    "esbuild": "^0.28.1"
+  }
+}
